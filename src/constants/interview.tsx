@@ -8,6 +8,7 @@ import DongEuiLogo from '@/public/images/common/dong-eui.svg';
 import DaeguBusanExpresswayLogo from '@/public/images/common/daegu-busan-expressway.svg';
 import PyunghwaHoldingsLogo from '@/public/images/common/pyunghwa-holdings.svg';
 import niaSrc from '@/public/images/common/nia.png';
+import incheonTransitSrc from '@/public/images/common/incheon-transit.gif';
 
 import { InterviewHistoryData } from '@/types/interview';
 
@@ -197,6 +198,7 @@ export const getInterviewlist = async (): Promise<InterviewHistoryData[]> => {
         { img: <KisaLogo role='img' aria-label='한국인터넷진흥원' />, text: '한국인터넷진흥원' },
         { img: <KoreaLocalLogo role='img' aria-label='한국지역정보개발원' />, text: '한국지역정보개발원' },
         { img: <Image src={niaSrc} alt='한국지능정보사회진흥원' width={176} />, text: '한국지능정보사회진흥원' },
+        { img: <Image src={incheonTransitSrc} alt='인천교통공사' width={176} />, text: '인천교통공사' },
       ],
     },
     {
