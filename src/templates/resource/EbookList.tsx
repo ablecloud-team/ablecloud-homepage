@@ -33,7 +33,12 @@ export function EbookList({ ebooksData, origin }: { ebooksData: EbookData[]; ori
             'flex w-full min-w-0 max-w-[379px] flex-col rounded-[20px] border border-[#eee] transition duration-200 hover:scale-102 hover:shadow-sm';
           const card = (
             <>
-              <Image src={v.imgSrc} alt='' className='h-[220px] w-full rounded-t-[20px] object-cover' />
+              <Image
+                src={v.imgSrc}
+                alt={v.title}
+                unoptimized={v.unoptimized}
+                className='h-[220px] w-full rounded-t-[20px] object-cover'
+              />
               <div className='flex flex-col gap-[10px] p-6'>
                 <div className='text-[12px] leading-[1.3] text-[#919191]'>{v.type}</div>
                 <div className='text-[16px] font-bold leading-[1.3]'>{v.title}</div>

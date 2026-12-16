@@ -26,6 +26,7 @@ export interface EbookData {
   description: string;
   href?: string;
   imgSrc: StaticImageData;
+  unoptimized?: boolean;
   date: string;
 }
 
