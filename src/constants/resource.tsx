@@ -88,6 +88,7 @@ export const getEbookData = async (): Promise<EbookData[]> => {
       href: 'ABLESTACK_Technical.pdf',
       date: '2025.09.15',
       imgSrc: ebook_1_Src,
+      unoptimized: true,
     },
     {
       type: 'ABLESTACK VS VMware',
