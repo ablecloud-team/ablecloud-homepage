@@ -36,7 +36,7 @@ export function EbookList({ ebooksData, origin }: { ebooksData: EbookData[]; ori
               <Image
                 src={v.imgSrc}
                 alt={v.title}
-                unoptimized={v.unoptimized}
+                  unoptimized
                 className='h-[220px] w-full rounded-t-[20px] object-cover'
               />
               <div className='flex flex-col gap-[10px] p-6'>
